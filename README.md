@@ -20,7 +20,7 @@ Observed result:
 - `PlistBuddy` reports that `NSMotionUsageDescription` does not exist.
 - `LocationModule.swift`, `MotionActivityPermissionRequester.swift`, and `MotionActivityStreamer.swift` still import CoreMotion or reference `CMMotionActivityManager`.
 
-The same config/native-source mismatch caused App Store Connect to reject a production archive built with the Expo 57 canary versions listed in the linked issue. This repository confirms that the mismatch also exists in the current stable packages; its archive has not been submitted to App Store Connect.
+The same config/native-source mismatch caused App Store Connect to reject a production archive built with the Expo 57 canary versions listed in [expo/expo#49319](https://github.com/expo/expo/issues/49319). This repository confirms that the mismatch also exists in the current stable packages; its archive has not been submitted to App Store Connect.
 
 ## Controls
 
